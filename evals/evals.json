@@ -1,0 +1,29 @@
+{
+  "skill_name": "renpy-translate",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把这个奇幻 RPG 游戏翻译成中文。游戏目录在 test-games/fantasy_rpg/game",
+      "expected_output": "analyze 命令正确检测到 game_genre=fantasy_rpg, say_mode=custom_say_strings。config 中写入 game_genre_label='奇幻 RPG', game_vibe='epic'",
+      "files": ["test-games/fantasy_rpg/game/translation_config.json"]
+    },
+    {
+      "id": 2,
+      "prompt": "把这个科幻游戏翻译成中文。游戏目录在 test-games/sci_fi/game",
+      "expected_output": "analyze 命令正确检测到 game_genre=sci_fi, say_mode=custom_say_strings。config 中写入 game_genre_label='科幻', game_vibe='tech'",
+      "files": ["test-games/sci_fi/game/translation_config.json"]
+    },
+    {
+      "id": 3,
+      "prompt": "把这个恋爱模拟游戏翻译成中文。游戏目录在 test-games/romance/game",
+      "expected_output": "analyze 命令正确检测到 game_genre=modern（现代日常）, say_mode=default_say。config 中写入 game_vibe='casual'",
+      "files": ["test-games/romance/game/translation_config.json"]
+    },
+    {
+      "id": 4,
+      "prompt": "翻译完成后，验证生成的翻译文件是否没有跨文件重复、没有 dialogue 节里的翻译条目",
+      "expected_output": "verify 命令正确统计 strings/dialogue 条目数，检查重复，清理 .rpyc 缓存",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ren'Py
+*.rpyc
+
+# Translation workspace (large temp files)
+**/narrator_export.json
+**/narrator_translations.json
+**/translation_config.json
